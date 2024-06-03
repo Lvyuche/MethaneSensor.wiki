@@ -91,7 +91,6 @@ Solution: We can't solve it by cooling down, adding antenna, or changing xDot, s
 
 * Wash Nano sensor with fresh air for 5 minutes after each turning on.
 
-*  
 
 
 
