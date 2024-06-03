@@ -6,6 +6,7 @@ Set up mapping experiment
 
 
   MQ-4(1) --------------- xDot ---------------- MQ-4(2)
+
                 AO         |           AO
 
                            | 
