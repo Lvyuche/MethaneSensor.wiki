@@ -32,11 +32,9 @@ Our solution: eliminate the abnormal data. After cooling down the system, restar
 (c) Solve the MCP1460 boost problem by rebuilding the MCP1460 circuit.
 
 
-# Details about experiments
+# Details about the mapping experiments
 
-## 1. Sensor Calibration.
-
-### Mapping Data Collection Experiment
+## Data Collection
 
 Topology: PC ---- xDot ----- MQ4-1, MQ4-2
 
@@ -52,10 +50,10 @@ Topology: PC ---- xDot ----- MQ4-1, MQ4-2
 
 > what's the correct data?
 
-> data after there is no apparent offset between each AO in only fresh air.
+> data when there is no apparent offset between each AO in only fresh air. It's easier to build an accurate mapping model by only capturing AO measured in 0 - 5000 ppm methane gas concentration because of the limitation of MQ4.
 
 
-### Mapping
+## Linear Regression Mapping
 
 * Preprocess the data to delete the abnormal data.
 
@@ -67,7 +65,15 @@ Topology: PC ---- xDot ----- MQ4-1, MQ4-2
 
 * Expectation: shorten the measurement time by mapping AO(turn on 5 seconds) to AO(stable) with high accuracy. 
 
+# General problems
 
+* Programming xDot: “PyOCD deploy failed, deploying using mass storage device” OR “The interface firmware FAILED to reset/halt the target MCU”
+
+<img width="350" alt="image" src="https://github.com/Lvyuche/MethaneSensor/assets/112199186/3cda11b6-6e72-45dd-8c73-3d257139224f">
+
+<img width="350" alt="image" src="https://github.com/Lvyuche/MethaneSensor/assets/112199186/5e692c3c-1c4d-4254-81fb-93006c78733c">
+
+Solution: Hold the “RESET” button during “drag & drop”. It’s useless to update the DAPLink firmware but don’t use DAPLink version 0254 ([0254_K20DX_XDOT_L151_0X8000.BIN](https://daplink.io/firmware/0254_k20dx_xdot_l151_0x8000.bin)) because it doesn’t support xDot
 
 
 
