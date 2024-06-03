@@ -65,7 +65,7 @@ Topology: PC ---- xDot ----- MQ4-1, MQ4-2
 
 * Expectation: shorten the measurement time by mapping AO(turn on 5 seconds) to AO(stable) with high accuracy. 
 
-# General problems
+# General problems & solutions
 
 * Programming xDot: “PyOCD deploy failed, deploying using mass storage device” OR “The interface firmware FAILED to reset/halt the target MCU”
 
@@ -86,5 +86,13 @@ Solution: Update the dependency library
 * LoraWan connection failed due to the wrong validation
 
 Solution: We can't solve it by cooling down, adding antenna, or changing xDot, so we believe changing the gate would solve the problem because we haven't encountered this problem before using this gateway. Changing the password for LoraWan in iiot.cpp and setup in gateway also works but that's not the solution we want.
+
+* Don't change the resistor of MQ4 after starting collecting AO or mapping process.
+
+* Wash Nano sensor with fresh air for 5 minutes after each turning on.
+
+*  
+
+
 
 
