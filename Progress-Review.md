@@ -1,15 +1,21 @@
 Welcome to the MethaneSensor wiki!
 
 # Current methane señor project progress:
-## 1. Sensor calibration: successfully mapping from 5 seconds AO to stable AO, ensuring shorten the heating time from 20 seconds to 5 seconds. successfully mapping from stable MQ4 AO to nano methane gas concentration, ensuring that AO is readable in PPM unit.
 
-### Current Problem: 
+## 1. Sensor calibration
+
+> successfully mapping from 5 seconds AO to stable AO, ensuring shorten the heating time from 20 seconds to 5 seconds. successfully mapping from stable MQ4 AO to nano methane gas concentration, ensuring that AO is readable in PPM unit.
+
+### Current Problem
+
 The MQ4 sensor is too unstable that it sometimes changes its characters based on unknown reason. for example, the basic AO in fresh air should be around 0.11, but sometimes the AO in fresh air will be around 0.9. 
 Our solution: eliminate the abnormal data. After cooling down the system, restart the system and capture data.
 
-## 2. Lithium-ion capacitor experiemnt: running the MQ4 xDot gas sensor system for 35 minutes with a fully charged Lithium-ion capacitor solar system from 4:30pm to 5:05pm without turning MQ4 on/off periodically.
+## 2. Lithium-ion capacitor experiemnt
 
-### Current Problem:
+> running the MQ4 xDot gas sensor system for 35 minutes with a fully charged Lithium-ion capacitor solar system from 4:30pm to 5:05pm without turning MQ4 on/off periodically.
+
+### Current Problem
 
 (a) MCP1460 doesn't work based on the circuit provided by datasheet, can't boost voltage successfully. 
 
