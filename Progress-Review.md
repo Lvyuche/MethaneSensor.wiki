@@ -80,6 +80,7 @@ Solution: Hold the “RESET” button during “drag & drop”. It’s useless t
 * Programming xDot: encounter legacy dependency problem while compiling iiot.cpp
 
 Solution: Update the dependency library
+
 <img width="350" alt="image" src="https://github.com/Lvyuche/MethaneSensor/assets/112199186/8aaecd6a-5eac-4e5b-98b1-8bc63cfd08be">
 
 
