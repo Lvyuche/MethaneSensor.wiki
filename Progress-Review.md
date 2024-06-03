@@ -8,8 +8,11 @@ Welcome to the MethaneSensor wiki!
 
 ### Current Problem
 
-The MQ4 sensor is too unstable that it sometimes changes its characters based on unknown reason. for example, the basic AO in fresh air should be around 0.11, but sometimes the AO in fresh air will be around 0.9. 
+(a) The MQ4 sensor is too unstable that it sometimes changes its characters based on unknown reason. for example, the basic AO in fresh air should be around 0.11, but sometimes the AO in fresh air will be around 0.9. 
+
 Our solution: eliminate the abnormal data. After cooling down the system, restart the system and capture data.
+
+(b) The 1 second slope doesn't work because the AO is too unstable that it has offset after averaging and sampling. And the slope for each 1 second is same even in different methane gas concentration.
 
 ## 2. Lithium-ion capacitor experiemnt
 
@@ -26,7 +29,8 @@ Our solution: eliminate the abnormal data. After cooling down the system, restar
 
 (b) If the system runs out of battery during the day, use larger solar panel and extend the MQ4 power-off time. If the system runs out of battery during the night, add one more super capacitor.
 
-(c) Solve the MCP1460 boost problem
+(c) Solve the MCP1460 boost problem by rebuilding the MCP1460 circuit.
+
 
 # Details about experiments
 
