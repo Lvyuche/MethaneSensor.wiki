@@ -1,7 +1,7 @@
 Welcome to the MethaneSensor wiki!
 
 
-# Sensor and Xdot
+# 1. Sensor and Xdot
 
 ## Mapping Experiment
 
