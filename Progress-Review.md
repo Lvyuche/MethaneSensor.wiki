@@ -74,7 +74,13 @@ Topology: PC ---- xDot ----- MQ4-1, MQ4-2
 <img width="350" alt="image" src="https://github.com/Lvyuche/MethaneSensor/assets/112199186/5e692c3c-1c4d-4254-81fb-93006c78733c">
 
 Solution: Hold the “RESET” button during “drag & drop”. It’s useless to update the DAPLink firmware but don’t use DAPLink version 0254 ([0254_K20DX_XDOT_L151_0X8000.BIN](https://daplink.io/firmware/0254_k20dx_xdot_l151_0x8000.bin)) because it doesn’t support xDot
+<img width="323" alt="image" src="https://github.com/Lvyuche/MethaneSensor/assets/112199186/f77338f5-b10b-4e2c-ae5f-e8a4c92e1def">
 
+
+* Programming xDot: encounter legacy dependency problem while compiling iiot.cpp
+
+Solution: Update the dependency library
+<img width="350" alt="image" src="https://github.com/Lvyuche/MethaneSensor/assets/112199186/8aaecd6a-5eac-4e5b-98b1-8bc63cfd08be">
 
 
 
