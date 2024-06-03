@@ -83,5 +83,9 @@ Solution: Update the dependency library
 
 <img width="350" alt="image" src="https://github.com/Lvyuche/MethaneSensor/assets/112199186/8aaecd6a-5eac-4e5b-98b1-8bc63cfd08be">
 
+* LoraWan connection failed due to the wrong validation
+
+Solution: We can't solve it by cooling down, adding antenna, or changing xDot, so we believe changing the gate would solve the problem because we haven't encountered this problem before using this gateway. Changing the password for LoraWan in iiot.cpp and setup in gateway also works but that's not the solution we want.
+
 
 
